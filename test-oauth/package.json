@@ -1,0 +1,31 @@
+{
+  "type": "module",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "base64url": "^3.0.1",
+    "body-parse": "^0.1.0",
+    "body-parser": "^1.13.2",
+    "consolidate": "^0.13.1",
+    "cors": "^2.7.1",
+    "express": "^4.21.2",
+    "jsrsasign": "^11.1.0",
+    "nosql": "^3.0.3",
+    "oidc-provider": "^8.6.0",
+    "openid-client": "^4.9.1",
+    "qs": "^6.13.0",
+    "randomstring": "^1.0.7",
+    "sync-request": "^2.0.1",
+    "underscore": "^1.8.3",
+    "underscore.string": "^3.1.1"
+  },
+  "name": "test-oauth",
+  "version": "1.0.0",
+  "description": "Example assumes an entry in the host file to resolve \"example\" to localhost.",
+  "main": "AiDP.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
